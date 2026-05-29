@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcial1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "container">
+
+        <h2>Registro de usuario</h2>
+        
+        <form id= "formulario">
+            <input type="text" id="nombre" placeholder="Nombre">
+            <div id="errorNombre" class="error"></div>
+        
+            <input type="text" id="apellido" placeholder="Apellido">
+            <div id="errorApellido" class="error"></div>
+
+            <input type="text" id="dni" placeholder="DNI">
+            <div id="errorDni" class="error"></div>
+        
+            <input type="email" id="email" placeholder="Email">
+            <div id="errorEmail" class="error"></div>
+        
+            <input type="date" id="fechaNacimiento">
+            <div id="errorFecha" class="error"></div>
+        
+            <input type="password" id="password" placeholder="Contraseña">
+            <div id="errorPassword" class="error"></div>
+        
+            <input type="password" id="confirmarPassword" placeholder="Confirmar contraseña">
+            <div id="errorConfirmarPassword" class="error"></div>
+
+            <button type="submit">Enviar</button>
+            <div id="mensaje" class="success"></div>
+
+            <div id="respuestas"></div>
+    
+        </form>
+      
+    </div>
+  
+
+    <script src = "script.js"> </script>
+
+    
+</body>
+</html>
